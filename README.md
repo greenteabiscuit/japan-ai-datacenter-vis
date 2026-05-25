@@ -33,6 +33,22 @@ Then open:
 http://localhost:8000/app/
 ```
 
+## Android app and widget prototype
+
+This repo also includes a lightweight Android shell in `mobile/`:
+
+- The Android app opens the detailed Leaflet prototype in a local `WebView`.
+- The home-screen widget uses a static map preview image and no background refresh, GPS, WebView, or JavaScript.
+- Tapping the widget opens the detailed app.
+
+Open the repo root in Android Studio, or build from the command line if you have Android Gradle tooling installed:
+
+```bash
+gradle :mobile:assembleDebug
+```
+
+At build time, Gradle copies the existing `app/`, `data/processed/`, and `docs/screenshot.png` files into generated Android assets/resources. The Android module intentionally does not duplicate those generated app/data files in git.
+
 ## Current limitations
 
 - This is a small manually curated Japan seed, not a complete production dataset.

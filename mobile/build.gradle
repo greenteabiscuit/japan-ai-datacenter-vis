@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.greenteabiscuit.japanaidatacentervis'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.greenteabiscuit.japanaidatacentervis'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0'
+    }
+
+    sourceSets {
+        main {
+            assets.srcDir layout.buildDirectory.dir('generated/assets/prototype')
+            res.srcDir layout.buildDirectory.dir('generated/res/prototype')
+        }
+    }
+}
+
+tasks.register('syncPrototypeAssets', Sync) {
+    from(rootProject.file('app')) {
+        into 'app'
+    }
+    from(rootProject.file('data/processed')) {
+        into 'data/processed'
+    }
+    into layout.buildDirectory.dir('generated/assets/prototype')
+}
+
+tasks.register('syncWidgetPreview', Copy) {
+    from(rootProject.file('docs/screenshot.png'))
+    into layout.buildDirectory.dir('generated/res/prototype/drawable-nodpi')
+    rename { 'widget_preview.png' }
+}
+
+tasks.named('preBuild') {
+    dependsOn 'syncPrototypeAssets', 'syncWidgetPreview'
+}
+
+tasks.matching { it.name.startsWith('merge') && it.name.endsWith('Assets') }.configureEach {
+    dependsOn 'syncPrototypeAssets'
+}
+
+tasks.matching { it.name.startsWith('merge') && it.name.endsWith('Resources') }.configureEach {
+    dependsOn 'syncWidgetPreview'
+}
