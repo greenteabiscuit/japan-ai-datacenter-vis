@@ -1,0 +1,9 @@
+{
+  "utilization_factor": 1.0,
+  "fallback_pue": 1.2,
+  "direct_wue_l_per_kwh_it": 1.0,
+  "indirect_water_l_per_kwh": 4.52,
+  "co2e_kg_per_kwh": 0.34,
+  "liters_to_gallons": 0.264172,
+  "notes": "Generic placeholder factors; replace with Japan grid/water factors before production use."
+}

@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Data Center Impact Prototype</title>
+    <link rel="stylesheet" href="./vendor/leaflet/leaflet.css" />
+    <script src="./vendor/leaflet/leaflet.js"></script>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        --bg: #f7f8fb;
+        --panel: #ffffff;
+        --text: #172033;
+        --muted: #63708a;
+        --border: #d9dfeb;
+        --blue: #2563eb;
+        --green: #16a34a;
+        --orange: #f97316;
+        --red: #dc2626;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+      }
+
+      header {
+        box-sizing: border-box;
+        height: 74px;
+        padding: 14px 20px;
+        background: #111827;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+      }
+
+      header h1 {
+        margin: 0 0 6px;
+        font-size: 22px;
+      }
+
+      header p {
+        margin: 0;
+        color: #cbd5e1;
+      }
+
+      .header-badge {
+        white-space: nowrap;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 999px;
+        padding: 6px 10px;
+        color: #e5e7eb;
+        font-size: 12px;
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: 420px minmax(0, 1fr);
+        height: calc(100vh - 74px);
+        min-height: 620px;
+      }
+
+      aside {
+        box-sizing: border-box;
+        border-right: 1px solid var(--border);
+        background: var(--panel);
+        padding: 18px;
+        overflow: auto;
+      }
+
+      #map {
+        height: 100%;
+        min-height: 620px;
+        width: 100%;
+        background: #e5edf7;
+      }
+
+      .control-block {
+        margin-bottom: 18px;
+      }
+
+      .toolbar {
+        display: grid;
+        gap: 10px;
+      }
+
+      label {
+        display: block;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+
+      input[type="range"] {
+        width: 100%;
+      }
+
+      input[type="search"] {
+        box-sizing: border-box;
+        width: 100%;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 11px;
+        font: inherit;
+      }
+
+      .month-label {
+        font-size: 28px;
+        font-weight: 800;
+        margin: 8px 0 4px;
+      }
+
+      .subtle {
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .card {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 12px;
+        background: #fbfcff;
+      }
+
+      .card .value {
+        font-size: 20px;
+        font-weight: 800;
+        margin-bottom: 3px;
+      }
+
+      .card .label {
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .legend {
+        display: grid;
+        gap: 7px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .legend span {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        margin-right: 8px;
+      }
+
+      .filters {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+
+      .filters label {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        margin: 0;
+        font-weight: 600;
+        color: #334155;
+        font-size: 13px;
+      }
+
+      .facility-list {
+        display: grid;
+        gap: 8px;
+        max-height: 300px;
+        overflow: auto;
+        padding-right: 2px;
+      }
+
+      .facility-row {
+        border: 1px solid var(--border);
+        background: #fff;
+        border-radius: 12px;
+        padding: 10px;
+        cursor: pointer;
+      }
+
+      .facility-row:hover {
+        border-color: var(--blue);
+        box-shadow: 0 2px 10px rgba(37, 99, 235, 0.12);
+      }
+
+      .facility-row-title {
+        font-weight: 800;
+        font-size: 13px;
+        margin-bottom: 3px;
+      }
+
+      .facility-row-meta {
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .note {
+        padding: 12px;
+        border: 1px solid #fbbf24;
+        background: #fffbeb;
+        color: #713f12;
+        border-radius: 12px;
+        font-size: 13px;
+        line-height: 1.45;
+      }
+
+      .assumptions {
+        font-size: 13px;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+
+      .popup-title {
+        font-weight: 800;
+        margin-bottom: 4px;
+      }
+
+      .popup-grid {
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 3px 10px;
+        font-size: 12px;
+      }
+
+      .popup-grid .key {
+        color: #64748b;
+      }
+
+      .leaflet-container {
+        font: inherit;
+      }
+
+      .leaflet-popup-content {
+        margin: 12px 14px;
+        min-width: 245px;
+      }
+
+      @media (max-width: 900px) {
+        header {
+          height: auto;
+          align-items: flex-start;
+          flex-direction: column;
+        }
+
+        .layout {
+          grid-template-columns: 1fr;
+          height: auto;
+        }
+
+        aside {
+          border-right: 0;
+          border-bottom: 1px solid var(--border);
+        }
+
+        #map {
+          min-height: 560px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>AI Data Center Impact Prototype</h1>
+        <p>Japan seed: facilities/projects + modeled energy, water, and CO₂ metrics.</p>
+      </div>
+      <div class="header-badge">Japan seed · not production data</div>
+    </header>
+    <main class="layout">
+      <aside>
+        <section class="control-block toolbar">
+          <label for="monthSlider">Selected month</label>
+          <input id="monthSlider" type="range" min="0" max="0" value="0" />
+          <div id="monthLabel" class="month-label">Loading…</div>
+          <div class="subtle" id="sliderRange"></div>
+        </section>
+
+        <section class="control-block">
+          <label for="searchBox">Search visible facilities</label>
+          <input id="searchBox" type="search" placeholder="Provider, facility, city, region…" />
+        </section>
+
+        <section class="control-block">
+          <label>Status filters</label>
+          <div class="filters">
+            <label><input type="checkbox" class="status-filter" value="active" checked /> Active</label>
+            <label><input type="checkbox" class="status-filter" value="construction" checked /> Construction</label>
+            <label><input type="checkbox" class="status-filter" value="announced" checked /> Announced</label>
+            <label><input type="checkbox" class="status-filter" value="cancelled" /> Cancelled</label>
+            <label><input type="checkbox" class="status-filter" value="withdrawn" /> Withdrawn</label>
+          </div>
+        </section>
+
+        <section class="control-block cards" id="cards"></section>
+
+        <section class="control-block">
+          <h3>Marker legend</h3>
+          <div class="legend">
+            <div><span style="background: #16a34a"></span>Active</div>
+            <div><span style="background: #f97316"></span>Construction</div>
+            <div><span style="background: #2563eb"></span>Announced</div>
+            <div><span style="background: #dc2626"></span>Cancelled / withdrawn</div>
+            <div><span style="background: #64748b"></span>Future / unknown</div>
+          </div>
+        </section>
+
+        <section class="control-block">
+          <h3>Visible facilities</h3>
+          <div id="facilityList" class="facility-list"></div>
+        </section>
+
+        <section class="control-block note">
+          This Japan-first prototype uses a manually sourced seed CSV. Facility water and CO₂ values are modeled estimates, not direct facility disclosures.
+        </section>
+
+        <section class="control-block assumptions" id="assumptions"></section>
+      </aside>
+      <div id="map"></div>
+    </main>
+
+    <script>
+      const DATA_ROOT = "../data/processed";
+
+      let facilities = [];
+      let monthlyMetrics = [];
+      let assumptions = {};
+      let markers = [];
+      let markerByFacilityId = new Map();
+      let selectedMonthIndex = 0;
+
+      const map = L.map("map", { preferCanvas: true, zoomControl: true }).setView([39.5, -98.35], 4);
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 18,
+        minZoom: 3,
+        attribution: "&copy; OpenStreetMap contributors",
+      }).addTo(map);
+
+      const markerLayer = L.layerGroup().addTo(map);
+
+      const fmt = new Intl.NumberFormat("en-US", { maximumFractionDigits: 1 });
+      const fmt0 = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+
+      function selectedStatuses() {
+        return new Set(
+          [...document.querySelectorAll(".status-filter:checked")].map((checkbox) => checkbox.value),
+        );
+      }
+
+      function searchTerm() {
+        return document.getElementById("searchBox").value.trim().toLowerCase();
+      }
+
+      function matchesSearch(f, term) {
+        if (!term) return true;
+        return [f.name, f.provider, f.city, f.state, f.state_code, f.county, f.country_code, f.country_name, f.source_name]
+          .filter(Boolean)
+          .some((value) => String(value).toLowerCase().includes(term));
+      }
+
+      function monthFloor(dateStr) {
+        if (!dateStr) return null;
+        return dateStr.slice(0, 7);
+      }
+
+      function statusForMonth(f, month) {
+        const cancelled = monthFloor(f.cancelled_date);
+        const withdrawn = monthFloor(f.withdrawn_date);
+        const activation = monthFloor(f.activation_date);
+        const construction = monthFloor(f.construction_start_date);
+        const announced = monthFloor(f.announced_date);
+        if (cancelled && month >= cancelled) return "cancelled";
+        if (withdrawn && month >= withdrawn) return "withdrawn";
+        if (activation && month >= activation) return "active";
+        if (construction && month >= construction) return "construction";
+        if (announced && month >= announced) return "announced";
+        if (!activation && !construction && !announced && ["active", "construction", "announced", "delayed"].includes(f.stage)) return f.stage;
+        return "future_or_unknown";
+      }
+
+      function statusColor(status) {
+        return {
+          active: "#16a34a",
+          construction: "#f97316",
+          announced: "#2563eb",
+          cancelled: "#dc2626",
+          withdrawn: "#dc2626",
+          future_or_unknown: "#64748b",
+        }[status] || "#64748b";
+      }
+
+      function modeledMetrics(f) {
+        const capacity = Number(f.capacity_mw_selected || 0);
+        const utilization = assumptions.utilization_factor || 1;
+        const pue = Number(f.pue_used || assumptions.fallback_pue || 1.2);
+        const dailyEnergyKwh = capacity * utilization * 24 * 1000;
+        const itEnergyKwh = dailyEnergyKwh / pue;
+        return {
+          dailyEnergyGwh: dailyEnergyKwh / 1_000_000,
+          directWaterGalDay: itEnergyKwh * (assumptions.direct_wue_l_per_kwh_it || 1) * (assumptions.liters_to_gallons || 0.264172),
+          indirectWaterGalDay: dailyEnergyKwh * (assumptions.indirect_water_l_per_kwh || 4.52) * (assumptions.liters_to_gallons || 0.264172),
+          co2TonsDay: (dailyEnergyKwh * (assumptions.co2e_kg_per_kwh || 0.34)) / 1000,
+        };
+      }
+
+      function card(value, label) {
+        return `<div class="card"><div class="value">${value}</div><div class="label">${label}</div></div>`;
+      }
+
+      function statusLabel(status) {
+        return status.replaceAll("_", " ");
+      }
+
+      function popupHtml(f, status) {
+        const m = modeledMetrics(f);
+        const sourceUrl = f.source_urls?.[0];
+        const sourceLink = sourceUrl ? `<a href="${sourceUrl}" target="_blank" rel="noreferrer">source</a>` : "";
+        return `
+          <div class="popup-title">${f.name || "Unnamed facility"}</div>
+          <div>${f.provider || "Unknown provider"}</div>
+          <hr />
+          <div class="popup-grid">
+            <div class="key">Status</div><div>${status}</div>
+            <div class="key">Workbook stage</div><div>${f.stage_raw || "unknown"}</div>
+            <div class="key">Capacity</div><div>${fmt.format(f.capacity_mw_selected || 0)} MW</div>
+            <div class="key">Capacity basis</div><div>${f.capacity_basis || "selected MW"}</div>
+            <div class="key">Energy/day</div><div>${fmt.format(m.dailyEnergyGwh)} GWh</div>
+            <div class="key">Direct water/day</div><div>${fmt0.format(m.directWaterGalDay)} gal</div>
+            <div class="key">Indirect water/day</div><div>${fmt0.format(m.indirectWaterGalDay)} gal</div>
+            <div class="key">CO₂e/day</div><div>${fmt0.format(m.co2TonsDay)} metric tons</div>
+            <div class="key">Location</div><div>${f.city || ""}, ${f.state || f.state_code || ""}, ${f.country_code || ""}</div>
+            <div class="key">Precision</div><div>${f.location_precision || "source"}${f.date_precision ? ` / ${f.date_precision} dates` : ""}</div>
+            <div class="key">AI flag</div><div>${f.ai_flag || "unknown"}</div>
+            <div class="key">Source</div><div>${f.source_name || "seed"} ${sourceLink}</div>
+          </div>
+        `;
+      }
+
+      function summarizeFacilities(visibleFacilities) {
+        const statusCounts = {};
+        const totals = {
+          activeCapacityMw: 0,
+          dailyEnergyGwh: 0,
+          directWaterGalDay: 0,
+          indirectWaterGalDay: 0,
+          co2TonsDay: 0,
+        };
+        visibleFacilities.forEach((f) => {
+          statusCounts[f.computed_status] = (statusCounts[f.computed_status] || 0) + 1;
+          if (f.computed_status !== "active") return;
+          const capacity = Number(f.capacity_mw_selected || 0);
+          const m = modeledMetrics(f);
+          totals.activeCapacityMw += capacity;
+          totals.dailyEnergyGwh += m.dailyEnergyGwh;
+          totals.directWaterGalDay += m.directWaterGalDay;
+          totals.indirectWaterGalDay += m.indirectWaterGalDay;
+          totals.co2TonsDay += m.co2TonsDay;
+        });
+        return { statusCounts, totals };
+      }
+
+      function render(monthIndex) {
+        selectedMonthIndex = monthIndex;
+        const row = monthlyMetrics[monthIndex];
+        if (!row) return;
+        const month = row.month;
+        const allowedStatuses = selectedStatuses();
+        const term = searchTerm();
+        document.getElementById("monthLabel").textContent = month;
+
+        markerLayer.clearLayers();
+        markers = [];
+        markerByFacilityId = new Map();
+        const visibleFacilities = [];
+        facilities.forEach((f) => {
+          if (f.latitude == null || f.longitude == null) return;
+          const status = statusForMonth(f, month);
+          if (!allowedStatuses.has(status)) return;
+          if (!matchesSearch(f, term)) return;
+          const capacity = Number(f.capacity_mw_selected || 0);
+          const radius = Math.max(4, Math.min(18, Math.sqrt(capacity || 1) * 1.35));
+          const marker = L.circleMarker([f.latitude, f.longitude], {
+            radius,
+            color: "#111827",
+            weight: 1,
+            fillColor: statusColor(status),
+            fillOpacity: 0.72,
+          }).bindPopup(popupHtml(f, status));
+          marker.addTo(markerLayer);
+          markers.push(marker);
+          markerByFacilityId.set(f.facility_id, marker);
+          visibleFacilities.push({ ...f, computed_status: status });
+        });
+
+        const summary = summarizeFacilities(visibleFacilities);
+        document.getElementById("cards").innerHTML = [
+          card(fmt0.format(summary.statusCounts.active || 0), "Active visible facilities"),
+          card(fmt0.format(summary.statusCounts.construction || 0), "Under construction"),
+          card(fmt0.format(summary.statusCounts.announced || 0), "Announced"),
+          card(`${fmt.format(summary.totals.activeCapacityMw / 1000)} GW`, "Active capacity"),
+          card(`${fmt.format(summary.totals.dailyEnergyGwh)} GWh`, "Modeled energy/day"),
+          card(`${fmt0.format(summary.totals.co2TonsDay)} t`, "Modeled CO₂e/day"),
+          card(`${fmt0.format(summary.totals.directWaterGalDay)} gal`, "Direct water/day"),
+          card(`${fmt0.format(summary.totals.indirectWaterGalDay)} gal`, "Indirect water/day"),
+        ].join("");
+
+        renderFacilityList(visibleFacilities);
+
+        if (markers.length) {
+          const group = L.featureGroup(markers);
+          map.fitBounds(group.getBounds().pad(0.12), { animate: false, maxZoom: 8 });
+        }
+        setTimeout(() => map.invalidateSize(), 0);
+      }
+
+      function renderFacilityList(visibleFacilities) {
+        const topFacilities = visibleFacilities
+          .sort((a, b) => Number(b.capacity_mw_selected || 0) - Number(a.capacity_mw_selected || 0))
+          .slice(0, 40);
+        const list = document.getElementById("facilityList");
+        if (!topFacilities.length) {
+          list.innerHTML = `<div class="subtle">No facilities match the current filters.</div>`;
+          return;
+        }
+        list.innerHTML = topFacilities
+          .map(
+            (f) => `
+              <div class="facility-row" data-id="${f.facility_id}">
+                <div class="facility-row-title">${f.name || "Unnamed facility"}</div>
+                <div class="facility-row-meta">${f.provider || "Unknown"} · ${statusLabel(f.computed_status)} · ${fmt.format(f.capacity_mw_selected || 0)} MW · ${f.city || ""}, ${f.state || f.state_code || ""}, ${f.country_code || ""}</div>
+              </div>
+            `,
+          )
+          .join("");
+        list.querySelectorAll(".facility-row").forEach((row) => {
+          row.addEventListener("click", () => {
+            const marker = markerByFacilityId.get(row.dataset.id);
+            if (!marker) return;
+            map.setView(marker.getLatLng(), Math.max(map.getZoom(), 8), { animate: true });
+            marker.openPopup();
+          });
+        });
+      }
+
+      async function init() {
+        [facilities, monthlyMetrics, assumptions] = await Promise.all([
+          fetch(`${DATA_ROOT}/facilities.json`).then((r) => r.json()),
+          fetch(`${DATA_ROOT}/facility_month_metrics.json`).then((r) => r.json()),
+          fetch(`${DATA_ROOT}/assumptions.json`).then((r) => r.json()),
+        ]);
+
+        document.getElementById("assumptions").innerHTML = `
+          <h3>Modeling assumptions</h3>
+          <div>Utilization: ${assumptions.utilization_factor}</div>
+          <div>Fallback PUE: ${assumptions.fallback_pue}</div>
+          <div>Direct WUE: ${assumptions.direct_wue_l_per_kwh_it} L/kWh IT</div>
+          <div>Indirect water: ${assumptions.indirect_water_l_per_kwh} L/kWh</div>
+          <div>CO₂e: ${assumptions.co2e_kg_per_kwh} kg/kWh</div>
+          <p>Japan rows currently use these generic placeholder factors until Japan-specific grid emissions and water factors are added.</p>
+        `;
+
+        const slider = document.getElementById("monthSlider");
+        slider.max = Math.max(0, monthlyMetrics.length - 1);
+        const defaultIndex = Math.max(0, monthlyMetrics.findIndex((row) => row.month === "2026-05"));
+        slider.value = defaultIndex;
+        document.getElementById("sliderRange").textContent = `${monthlyMetrics[0]?.month || ""} → ${monthlyMetrics.at(-1)?.month || ""}`;
+        slider.addEventListener("input", () => render(Number(slider.value)));
+        document.getElementById("searchBox").addEventListener("input", () => render(selectedMonthIndex));
+        document.querySelectorAll(".status-filter").forEach((checkbox) => {
+          checkbox.addEventListener("change", () => render(selectedMonthIndex));
+        });
+        window.addEventListener("resize", () => map.invalidateSize());
+        render(defaultIndex);
+      }
+
+      init().catch((error) => {
+        console.error(error);
+        document.getElementById("monthLabel").textContent = "Failed to load data";
+      });
+    </script>
+  </body>
+</html>

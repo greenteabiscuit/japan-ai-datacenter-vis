@@ -1,0 +1,2245 @@
+[
+  {
+    "month": "2018-11",
+    "visible_count": 4,
+    "status_counts": {
+      "future_or_unknown": 19,
+      "announced": 3,
+      "active": 1
+    },
+    "active_capacity_mw": 20.0,
+    "active_capacity_gw": 0.02,
+    "daily_energy_gwh": 0.48,
+    "average_power_gw": 0.02,
+    "direct_water_gallons_day": 105668.8,
+    "indirect_water_gallons_day": 573147.5712,
+    "co2e_metric_tons_day": 163.2
+  },
+  {
+    "month": "2018-12",
+    "visible_count": 4,
+    "status_counts": {
+      "future_or_unknown": 19,
+      "announced": 3,
+      "active": 1
+    },
+    "active_capacity_mw": 20.0,
+    "active_capacity_gw": 0.02,
+    "daily_energy_gwh": 0.48,
+    "average_power_gw": 0.02,
+    "direct_water_gallons_day": 105668.8,
+    "indirect_water_gallons_day": 573147.5712,
+    "co2e_metric_tons_day": 163.2
+  },
+  {
+    "month": "2019-01",
+    "visible_count": 4,
+    "status_counts": {
+      "future_or_unknown": 19,
+      "announced": 3,
+      "active": 1
+    },
+    "active_capacity_mw": 20.0,
+    "active_capacity_gw": 0.02,
+    "daily_energy_gwh": 0.48,
+    "average_power_gw": 0.02,
+    "direct_water_gallons_day": 105668.8,
+    "indirect_water_gallons_day": 573147.5712,
+    "co2e_metric_tons_day": 163.2
+  },
+  {
+    "month": "2019-02",
+    "visible_count": 4,
+    "status_counts": {
+      "future_or_unknown": 19,
+      "announced": 3,
+      "active": 1
+    },
+    "active_capacity_mw": 20.0,
+    "active_capacity_gw": 0.02,
+    "daily_energy_gwh": 0.48,
+    "average_power_gw": 0.02,
+    "direct_water_gallons_day": 105668.8,
+    "indirect_water_gallons_day": 573147.5712,
+    "co2e_metric_tons_day": 163.2
+  },
+  {
+    "month": "2019-03",
+    "visible_count": 4,
+    "status_counts": {
+      "future_or_unknown": 19,
+      "announced": 3,
+      "active": 1
+    },
+    "active_capacity_mw": 20.0,
+    "active_capacity_gw": 0.02,
+    "daily_energy_gwh": 0.48,
+    "average_power_gw": 0.02,
+    "direct_water_gallons_day": 105668.8,
+    "indirect_water_gallons_day": 573147.5712,
+    "co2e_metric_tons_day": 163.2
+  },
+  {
+    "month": "2019-04",
+    "visible_count": 4,
+    "status_counts": {
+      "future_or_unknown": 19,
+      "announced": 3,
+      "active": 1
+    },
+    "active_capacity_mw": 20.0,
+    "active_capacity_gw": 0.02,
+    "daily_energy_gwh": 0.48,
+    "average_power_gw": 0.02,
+    "direct_water_gallons_day": 105668.8,
+    "indirect_water_gallons_day": 573147.5712,
+    "co2e_metric_tons_day": 163.2
+  },
+  {
+    "month": "2019-05",
+    "visible_count": 5,
+    "status_counts": {
+      "future_or_unknown": 18,
+      "announced": 3,
+      "active": 2
+    },
+    "active_capacity_mw": 30.0,
+    "active_capacity_gw": 0.03,
+    "daily_energy_gwh": 0.72,
+    "average_power_gw": 0.03,
+    "direct_water_gallons_day": 158503.2,
+    "indirect_water_gallons_day": 859721.3568,
+    "co2e_metric_tons_day": 244.79999999999998
+  },
+  {
+    "month": "2019-06",
+    "visible_count": 5,
+    "status_counts": {
+      "future_or_unknown": 18,
+      "announced": 2,
+      "active": 3
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2019-07",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2019-08",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2019-09",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2019-10",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2019-11",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2019-12",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-01",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-02",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-03",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-04",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-05",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-06",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-07",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-08",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-09",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-10",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-11",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2020-12",
+    "visible_count": 6,
+    "status_counts": {
+      "future_or_unknown": 17,
+      "announced": 2,
+      "active": 4
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-01",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-02",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-03",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-04",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-05",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-06",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-07",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-08",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-09",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-10",
+    "visible_count": 7,
+    "status_counts": {
+      "announced": 3,
+      "active": 4,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 58.0,
+    "active_capacity_gw": 0.058,
+    "daily_energy_gwh": 1.3920000000000001,
+    "average_power_gw": 0.058,
+    "direct_water_gallons_day": 306439.52,
+    "indirect_water_gallons_day": 1662127.9564800002,
+    "co2e_metric_tons_day": 473.28
+  },
+  {
+    "month": "2021-11",
+    "visible_count": 7,
+    "status_counts": {
+      "active": 5,
+      "announced": 2,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2021-12",
+    "visible_count": 7,
+    "status_counts": {
+      "active": 5,
+      "announced": 2,
+      "future_or_unknown": 16
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-01",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-02",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-03",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-04",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-05",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-06",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-07",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-08",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-09",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-10",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-11",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2022-12",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2023-01",
+    "visible_count": 8,
+    "status_counts": {
+      "active": 5,
+      "announced": 3,
+      "future_or_unknown": 15
+    },
+    "active_capacity_mw": 358.0,
+    "active_capacity_gw": 0.358,
+    "daily_energy_gwh": 8.592,
+    "average_power_gw": 0.35800000000000004,
+    "direct_water_gallons_day": 1960385.954782609,
+    "indirect_water_gallons_day": 10259341.52448,
+    "co2e_metric_tons_day": 2921.2799999999997
+  },
+  {
+    "month": "2023-02",
+    "visible_count": 9,
+    "status_counts": {
+      "active": 6,
+      "announced": 3,
+      "future_or_unknown": 14
+    },
+    "active_capacity_mw": 379.0,
+    "active_capacity_gw": 0.379,
+    "daily_energy_gwh": 9.096,
+    "average_power_gw": 0.37900000000000006,
+    "direct_water_gallons_day": 2071338.194782609,
+    "indirect_water_gallons_day": 10861146.47424,
+    "co2e_metric_tons_day": 3092.64
+  },
+  {
+    "month": "2023-03",
+    "visible_count": 9,
+    "status_counts": {
+      "active": 6,
+      "announced": 3,
+      "future_or_unknown": 14
+    },
+    "active_capacity_mw": 379.0,
+    "active_capacity_gw": 0.379,
+    "daily_energy_gwh": 9.096,
+    "average_power_gw": 0.37900000000000006,
+    "direct_water_gallons_day": 2071338.194782609,
+    "indirect_water_gallons_day": 10861146.47424,
+    "co2e_metric_tons_day": 3092.64
+  },
+  {
+    "month": "2023-04",
+    "visible_count": 10,
+    "status_counts": {
+      "active": 6,
+      "announced": 4,
+      "future_or_unknown": 13
+    },
+    "active_capacity_mw": 379.0,
+    "active_capacity_gw": 0.379,
+    "daily_energy_gwh": 9.096,
+    "average_power_gw": 0.37900000000000006,
+    "direct_water_gallons_day": 2071338.194782609,
+    "indirect_water_gallons_day": 10861146.47424,
+    "co2e_metric_tons_day": 3092.64
+  },
+  {
+    "month": "2023-05",
+    "visible_count": 10,
+    "status_counts": {
+      "active": 6,
+      "announced": 4,
+      "future_or_unknown": 13
+    },
+    "active_capacity_mw": 379.0,
+    "active_capacity_gw": 0.379,
+    "daily_energy_gwh": 9.096,
+    "average_power_gw": 0.37900000000000006,
+    "direct_water_gallons_day": 2071338.194782609,
+    "indirect_water_gallons_day": 10861146.47424,
+    "co2e_metric_tons_day": 3092.64
+  },
+  {
+    "month": "2023-06",
+    "visible_count": 10,
+    "status_counts": {
+      "active": 6,
+      "announced": 4,
+      "future_or_unknown": 13
+    },
+    "active_capacity_mw": 379.0,
+    "active_capacity_gw": 0.379,
+    "daily_energy_gwh": 9.096,
+    "average_power_gw": 0.37900000000000006,
+    "direct_water_gallons_day": 2071338.194782609,
+    "indirect_water_gallons_day": 10861146.47424,
+    "co2e_metric_tons_day": 3092.64
+  },
+  {
+    "month": "2023-07",
+    "visible_count": 11,
+    "status_counts": {
+      "active": 7,
+      "announced": 4,
+      "future_or_unknown": 12
+    },
+    "active_capacity_mw": 389.0,
+    "active_capacity_gw": 0.389,
+    "daily_energy_gwh": 9.336,
+    "average_power_gw": 0.38900000000000007,
+    "direct_water_gallons_day": 2124172.594782609,
+    "indirect_water_gallons_day": 11147720.259839999,
+    "co2e_metric_tons_day": 3174.24
+  },
+  {
+    "month": "2023-08",
+    "visible_count": 11,
+    "status_counts": {
+      "active": 7,
+      "announced": 4,
+      "future_or_unknown": 12
+    },
+    "active_capacity_mw": 389.0,
+    "active_capacity_gw": 0.389,
+    "daily_energy_gwh": 9.336,
+    "average_power_gw": 0.38900000000000007,
+    "direct_water_gallons_day": 2124172.594782609,
+    "indirect_water_gallons_day": 11147720.259839999,
+    "co2e_metric_tons_day": 3174.24
+  },
+  {
+    "month": "2023-09",
+    "visible_count": 11,
+    "status_counts": {
+      "active": 7,
+      "announced": 4,
+      "future_or_unknown": 12
+    },
+    "active_capacity_mw": 389.0,
+    "active_capacity_gw": 0.389,
+    "daily_energy_gwh": 9.336,
+    "average_power_gw": 0.38900000000000007,
+    "direct_water_gallons_day": 2124172.594782609,
+    "indirect_water_gallons_day": 11147720.259839999,
+    "co2e_metric_tons_day": 3174.24
+  },
+  {
+    "month": "2023-10",
+    "visible_count": 11,
+    "status_counts": {
+      "active": 7,
+      "announced": 4,
+      "future_or_unknown": 12
+    },
+    "active_capacity_mw": 389.0,
+    "active_capacity_gw": 0.389,
+    "daily_energy_gwh": 9.336,
+    "average_power_gw": 0.38900000000000007,
+    "direct_water_gallons_day": 2124172.594782609,
+    "indirect_water_gallons_day": 11147720.259839999,
+    "co2e_metric_tons_day": 3174.24
+  },
+  {
+    "month": "2023-11",
+    "visible_count": 12,
+    "status_counts": {
+      "active": 7,
+      "announced": 5,
+      "future_or_unknown": 11
+    },
+    "active_capacity_mw": 389.0,
+    "active_capacity_gw": 0.389,
+    "daily_energy_gwh": 9.336,
+    "average_power_gw": 0.38900000000000007,
+    "direct_water_gallons_day": 2124172.594782609,
+    "indirect_water_gallons_day": 11147720.259839999,
+    "co2e_metric_tons_day": 3174.24
+  },
+  {
+    "month": "2023-12",
+    "visible_count": 12,
+    "status_counts": {
+      "active": 7,
+      "announced": 5,
+      "future_or_unknown": 11
+    },
+    "active_capacity_mw": 389.0,
+    "active_capacity_gw": 0.389,
+    "daily_energy_gwh": 9.336,
+    "average_power_gw": 0.38900000000000007,
+    "direct_water_gallons_day": 2124172.594782609,
+    "indirect_water_gallons_day": 11147720.259839999,
+    "co2e_metric_tons_day": 3174.24
+  },
+  {
+    "month": "2024-01",
+    "visible_count": 12,
+    "status_counts": {
+      "active": 7,
+      "announced": 5,
+      "future_or_unknown": 11
+    },
+    "active_capacity_mw": 389.0,
+    "active_capacity_gw": 0.389,
+    "daily_energy_gwh": 9.336,
+    "average_power_gw": 0.38900000000000007,
+    "direct_water_gallons_day": 2124172.594782609,
+    "indirect_water_gallons_day": 11147720.259839999,
+    "co2e_metric_tons_day": 3174.24
+  },
+  {
+    "month": "2024-02",
+    "visible_count": 12,
+    "status_counts": {
+      "active": 7,
+      "announced": 5,
+      "future_or_unknown": 11
+    },
+    "active_capacity_mw": 389.0,
+    "active_capacity_gw": 0.389,
+    "daily_energy_gwh": 9.336,
+    "average_power_gw": 0.38900000000000007,
+    "direct_water_gallons_day": 2124172.594782609,
+    "indirect_water_gallons_day": 11147720.259839999,
+    "co2e_metric_tons_day": 3174.24
+  },
+  {
+    "month": "2024-03",
+    "visible_count": 13,
+    "status_counts": {
+      "active": 8,
+      "announced": 5,
+      "future_or_unknown": 10
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2024-04",
+    "visible_count": 13,
+    "status_counts": {
+      "active": 8,
+      "announced": 5,
+      "future_or_unknown": 10
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2024-05",
+    "visible_count": 13,
+    "status_counts": {
+      "active": 8,
+      "announced": 5,
+      "future_or_unknown": 10
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2024-06",
+    "visible_count": 13,
+    "status_counts": {
+      "active": 8,
+      "announced": 5,
+      "future_or_unknown": 10
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2024-07",
+    "visible_count": 13,
+    "status_counts": {
+      "active": 8,
+      "announced": 5,
+      "future_or_unknown": 10
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2024-08",
+    "visible_count": 13,
+    "status_counts": {
+      "active": 8,
+      "announced": 5,
+      "future_or_unknown": 10
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2024-09",
+    "visible_count": 13,
+    "status_counts": {
+      "active": 8,
+      "announced": 5,
+      "future_or_unknown": 10
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2024-10",
+    "visible_count": 15,
+    "status_counts": {
+      "active": 8,
+      "announced": 7,
+      "future_or_unknown": 8
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2024-11",
+    "visible_count": 15,
+    "status_counts": {
+      "active": 8,
+      "announced": 7,
+      "future_or_unknown": 8
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2024-12",
+    "visible_count": 15,
+    "status_counts": {
+      "active": 8,
+      "announced": 7,
+      "future_or_unknown": 8
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2025-01",
+    "visible_count": 15,
+    "status_counts": {
+      "active": 8,
+      "announced": 7,
+      "future_or_unknown": 8
+    },
+    "active_capacity_mw": 423.0,
+    "active_capacity_gw": 0.423,
+    "daily_energy_gwh": 10.152000000000001,
+    "average_power_gw": 0.42300000000000004,
+    "direct_water_gallons_day": 2303809.554782609,
+    "indirect_water_gallons_day": 12122071.130879998,
+    "co2e_metric_tons_day": 3451.68
+  },
+  {
+    "month": "2025-02",
+    "visible_count": 15,
+    "status_counts": {
+      "active": 9,
+      "announced": 6,
+      "future_or_unknown": 8
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-03",
+    "visible_count": 15,
+    "status_counts": {
+      "active": 9,
+      "announced": 6,
+      "future_or_unknown": 8
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-04",
+    "visible_count": 17,
+    "status_counts": {
+      "active": 9,
+      "announced": 5,
+      "construction": 3,
+      "future_or_unknown": 6
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-05",
+    "visible_count": 20,
+    "status_counts": {
+      "active": 9,
+      "announced": 8,
+      "construction": 3,
+      "future_or_unknown": 3
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-06",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 10,
+      "announced": 8,
+      "construction": 4,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-07",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 10,
+      "announced": 8,
+      "construction": 4,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-08",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 10,
+      "announced": 8,
+      "construction": 4,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-09",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 10,
+      "announced": 8,
+      "construction": 4,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-10",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 10,
+      "announced": 7,
+      "construction": 5,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-11",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 10,
+      "announced": 7,
+      "construction": 5,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2025-12",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 11,
+      "announced": 6,
+      "construction": 5,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2026-01",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 12,
+      "announced": 5,
+      "construction": 5,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2026-02",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 12,
+      "announced": 5,
+      "construction": 5,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2026-03",
+    "visible_count": 22,
+    "status_counts": {
+      "active": 12,
+      "announced": 5,
+      "construction": 5,
+      "future_or_unknown": 1
+    },
+    "active_capacity_mw": 443.0,
+    "active_capacity_gw": 0.443,
+    "daily_energy_gwh": 10.632000000000001,
+    "average_power_gw": 0.44300000000000006,
+    "direct_water_gallons_day": 2409478.354782609,
+    "indirect_water_gallons_day": 12695218.702079998,
+    "co2e_metric_tons_day": 3614.8799999999997
+  },
+  {
+    "month": "2026-04",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 13,
+      "announced": 5,
+      "construction": 5
+    },
+    "active_capacity_mw": 473.0,
+    "active_capacity_gw": 0.473,
+    "daily_energy_gwh": 11.352000000000002,
+    "average_power_gw": 0.4730000000000001,
+    "direct_water_gallons_day": 2567981.5547826085,
+    "indirect_water_gallons_day": 13554940.058879996,
+    "co2e_metric_tons_day": 3859.68
+  },
+  {
+    "month": "2026-05",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 13,
+      "announced": 5,
+      "construction": 5
+    },
+    "active_capacity_mw": 473.0,
+    "active_capacity_gw": 0.473,
+    "daily_energy_gwh": 11.352000000000002,
+    "average_power_gw": 0.4730000000000001,
+    "direct_water_gallons_day": 2567981.5547826085,
+    "indirect_water_gallons_day": 13554940.058879996,
+    "co2e_metric_tons_day": 3859.68
+  },
+  {
+    "month": "2026-06",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 13,
+      "announced": 5,
+      "construction": 5
+    },
+    "active_capacity_mw": 473.0,
+    "active_capacity_gw": 0.473,
+    "daily_energy_gwh": 11.352000000000002,
+    "average_power_gw": 0.4730000000000001,
+    "direct_water_gallons_day": 2567981.5547826085,
+    "indirect_water_gallons_day": 13554940.058879996,
+    "co2e_metric_tons_day": 3859.68
+  },
+  {
+    "month": "2026-07",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 14,
+      "announced": 5,
+      "construction": 4
+    },
+    "active_capacity_mw": 483.0,
+    "active_capacity_gw": 0.483,
+    "daily_energy_gwh": 11.592000000000002,
+    "average_power_gw": 0.4830000000000001,
+    "direct_water_gallons_day": 2620815.9547826084,
+    "indirect_water_gallons_day": 13841513.844479995,
+    "co2e_metric_tons_day": 3941.2799999999997
+  },
+  {
+    "month": "2026-08",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 14,
+      "announced": 5,
+      "construction": 4
+    },
+    "active_capacity_mw": 483.0,
+    "active_capacity_gw": 0.483,
+    "daily_energy_gwh": 11.592000000000002,
+    "average_power_gw": 0.4830000000000001,
+    "direct_water_gallons_day": 2620815.9547826084,
+    "indirect_water_gallons_day": 13841513.844479995,
+    "co2e_metric_tons_day": 3941.2799999999997
+  },
+  {
+    "month": "2026-09",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 14,
+      "announced": 5,
+      "construction": 4
+    },
+    "active_capacity_mw": 483.0,
+    "active_capacity_gw": 0.483,
+    "daily_energy_gwh": 11.592000000000002,
+    "average_power_gw": 0.4830000000000001,
+    "direct_water_gallons_day": 2620815.9547826084,
+    "indirect_water_gallons_day": 13841513.844479995,
+    "co2e_metric_tons_day": 3941.2799999999997
+  },
+  {
+    "month": "2026-10",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 14,
+      "announced": 5,
+      "construction": 4
+    },
+    "active_capacity_mw": 483.0,
+    "active_capacity_gw": 0.483,
+    "daily_energy_gwh": 11.592000000000002,
+    "average_power_gw": 0.4830000000000001,
+    "direct_water_gallons_day": 2620815.9547826084,
+    "indirect_water_gallons_day": 13841513.844479995,
+    "co2e_metric_tons_day": 3941.2799999999997
+  },
+  {
+    "month": "2026-11",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 14,
+      "announced": 5,
+      "construction": 4
+    },
+    "active_capacity_mw": 483.0,
+    "active_capacity_gw": 0.483,
+    "daily_energy_gwh": 11.592000000000002,
+    "average_power_gw": 0.4830000000000001,
+    "direct_water_gallons_day": 2620815.9547826084,
+    "indirect_water_gallons_day": 13841513.844479995,
+    "co2e_metric_tons_day": 3941.2799999999997
+  },
+  {
+    "month": "2026-12",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 14,
+      "announced": 5,
+      "construction": 4
+    },
+    "active_capacity_mw": 483.0,
+    "active_capacity_gw": 0.483,
+    "daily_energy_gwh": 11.592000000000002,
+    "average_power_gw": 0.4830000000000001,
+    "direct_water_gallons_day": 2620815.9547826084,
+    "indirect_water_gallons_day": 13841513.844479995,
+    "co2e_metric_tons_day": 3941.2799999999997
+  },
+  {
+    "month": "2027-01",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 14,
+      "announced": 5,
+      "construction": 4
+    },
+    "active_capacity_mw": 483.0,
+    "active_capacity_gw": 0.483,
+    "daily_energy_gwh": 11.592000000000002,
+    "average_power_gw": 0.4830000000000001,
+    "direct_water_gallons_day": 2620815.9547826084,
+    "indirect_water_gallons_day": 13841513.844479995,
+    "co2e_metric_tons_day": 3941.2799999999997
+  },
+  {
+    "month": "2027-02",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 14,
+      "announced": 5,
+      "construction": 4
+    },
+    "active_capacity_mw": 483.0,
+    "active_capacity_gw": 0.483,
+    "daily_energy_gwh": 11.592000000000002,
+    "average_power_gw": 0.4830000000000001,
+    "direct_water_gallons_day": 2620815.9547826084,
+    "indirect_water_gallons_day": 13841513.844479995,
+    "co2e_metric_tons_day": 3941.2799999999997
+  },
+  {
+    "month": "2027-03",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 16,
+      "announced": 4,
+      "construction": 3
+    },
+    "active_capacity_mw": 783.0,
+    "active_capacity_gw": 0.783,
+    "daily_energy_gwh": 18.792,
+    "average_power_gw": 0.7830000000000001,
+    "direct_water_gallons_day": 4205847.954782609,
+    "indirect_water_gallons_day": 22438727.412479997,
+    "co2e_metric_tons_day": 6389.28
+  },
+  {
+    "month": "2027-04",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 16,
+      "announced": 4,
+      "construction": 3
+    },
+    "active_capacity_mw": 783.0,
+    "active_capacity_gw": 0.783,
+    "daily_energy_gwh": 18.792,
+    "average_power_gw": 0.7830000000000001,
+    "direct_water_gallons_day": 4205847.954782609,
+    "indirect_water_gallons_day": 22438727.412479997,
+    "co2e_metric_tons_day": 6389.28
+  },
+  {
+    "month": "2027-05",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 16,
+      "announced": 4,
+      "construction": 3
+    },
+    "active_capacity_mw": 783.0,
+    "active_capacity_gw": 0.783,
+    "daily_energy_gwh": 18.792,
+    "average_power_gw": 0.7830000000000001,
+    "direct_water_gallons_day": 4205847.954782609,
+    "indirect_water_gallons_day": 22438727.412479997,
+    "co2e_metric_tons_day": 6389.28
+  },
+  {
+    "month": "2027-06",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 16,
+      "announced": 4,
+      "construction": 3
+    },
+    "active_capacity_mw": 783.0,
+    "active_capacity_gw": 0.783,
+    "daily_energy_gwh": 18.792,
+    "average_power_gw": 0.7830000000000001,
+    "direct_water_gallons_day": 4205847.954782609,
+    "indirect_water_gallons_day": 22438727.412479997,
+    "co2e_metric_tons_day": 6389.28
+  },
+  {
+    "month": "2027-07",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2027-08",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2027-09",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2027-10",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2027-11",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2027-12",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2028-01",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2028-02",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2028-03",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2028-04",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2028-05",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2028-06",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 18,
+      "announced": 4,
+      "construction": 1
+    },
+    "active_capacity_mw": 833.0,
+    "active_capacity_gw": 0.833,
+    "daily_energy_gwh": 19.992000000000004,
+    "average_power_gw": 0.8330000000000002,
+    "direct_water_gallons_day": 4470019.954782609,
+    "indirect_water_gallons_day": 23871596.34048,
+    "co2e_metric_tons_day": 6797.280000000001
+  },
+  {
+    "month": "2028-07",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2028-08",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2028-09",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2028-10",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2028-11",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2028-12",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-01",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-02",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-03",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-04",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-05",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-06",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-07",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-08",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-09",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-10",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-11",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2029-12",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2030-01",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2030-02",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2030-03",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2030-04",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2030-05",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2030-06",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 20,
+      "announced": 3
+    },
+    "active_capacity_mw": 869.0,
+    "active_capacity_gw": 0.869,
+    "daily_energy_gwh": 20.856000000000005,
+    "average_power_gw": 0.8690000000000002,
+    "direct_water_gallons_day": 4660223.794782609,
+    "indirect_water_gallons_day": 24903261.96864,
+    "co2e_metric_tons_day": 7091.040000000001
+  },
+  {
+    "month": "2030-07",
+    "visible_count": 23,
+    "status_counts": {
+      "active": 21,
+      "announced": 2
+    },
+    "active_capacity_mw": 1069.0,
+    "active_capacity_gw": 1.069,
+    "daily_energy_gwh": 25.656,
+    "average_power_gw": 1.0690000000000002,
+    "direct_water_gallons_day": 5716911.794782609,
+    "indirect_water_gallons_day": 30634737.680639997,
+    "co2e_metric_tons_day": 8723.04
+  }
+]
